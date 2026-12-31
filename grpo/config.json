@@ -1,0 +1,65 @@
+{
+  "source_sha": "16ba72453586cfb8a45a37af57586bd9ef95339bf3f2720cc9b7ed93baf13e57",
+  "exclude": [
+    "R2R/train/2698",
+    "R2R/train/3148",
+    "R2R/train/3189",
+    "R2R/train/4097",
+    "R2R/train/7500",
+    "R2R/train/9013",
+    "R2R/train/9171",
+    "R2R/train/9300",
+    "RxR/train/25489",
+    "RxR/train/27741",
+    "RxR/train/31744",
+    "RxR/train/33462",
+    "RxR/train/34607",
+    "RxR/train/41223",
+    "RxR/train/41432",
+    "RxR/train/45025"
+  ],
+  "seed": 20261230,
+  "rounds": 3,
+  "initial_groups": 500,
+  "increment": 32,
+  "min_kept": 350,
+  "max_groups": 2004,
+  "updates_per_round": 160,
+  "micro": 80,
+  "dp": 4,
+  "accumulation": 1,
+  "global_batch": 320,
+  "rl_per_step": 256,
+  "sft_per_step": 64,
+  "lr": 6e-07,
+  "weights": [
+    0.5,
+    1,
+    1.5,
+    2
+  ],
+  "temperature": [
+    0.25,
+    0.25
+  ],
+  "null_per_round": 1024,
+  "alpha": 1.0,
+  "sft_coeff": 0.2,
+  "clip": 0.2,
+  "eval": [
+    1.5
+  ],
+  "eval_n": 1839,
+  "checkpoint_interval": 10,
+  "stalled": [
+    32,
+    0.05
+  ],
+  "severe": [
+    10,
+    0.5
+  ],
+  "round1": "6bdf262d495fd10e75e2775379d75a347171f418d13920f9ff84c19cc4d81ece",
+  "round2": "e974913708a07c2e4b583ac14ec54cead3f3dbbd40940013109e7acadc49c3e3",
+  "round3": "20b487a17a87571cf95758ae5e172fb3b760e390eb7d045655e171ed7e250b06"
+}

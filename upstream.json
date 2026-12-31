@@ -1,0 +1,30 @@
+{
+  "original_eval": "a70bfad1062989d2a670c729d039e005cfb86fab0ddba677a5991fa450149e8c",
+  "original_recdata": "ed08f456cc798aafaedb26efd0d7c1efb4fd03296a18b06db85234ca2e2e673f",
+  "original_sources": {
+    "../expert/core.py": "19d15fd3365d8d748249870154b8098cedbf0e1f7cc7b0685c963fe549a59267",
+    "../expert/forks.py": "2aa6a80eabe1adccf72dbae681485a518799994e4dcc45a0a8fc367067048446",
+    "../expert/label.py": "26546f97fef98eda25abc10233bfd8d777da559bb6ea79329b57f4b35a8c146f",
+    "../expert/native_tree_io.py": "07f2bd5b497b59e14a56743633cd06d1621b7ba2fe3d7f6b05ecf56062f62b2f",
+    "../expert/query_ids_512.npy": "dfc6b227ceab40ea006080da3dd59b93115788eb172c30303569a7060f3e5275",
+    "../expert/tree4_labels.py": "ec1f7c467dc7ce023c373046b9e7e3b5fa9979c9345ac0e12502ffc4e29151d2",
+    "../grpo/clean.py": "3bc3187f5a84d2da08eeeb76d781be98777a9035331c8a17dcec08d668b0f467",
+    "../grpo/collect.py": "8868ca2138679688b9f06f29d746d43bced61cc837e55e8ea2018f5ce5868c54",
+    "../grpo/common.py": "e112050662509a8903dab6b59eb6cde74c4eadec92349dec7b7e3ad026efe014",
+    "../grpo/config.json": "a451452111472263a98d6f61a5cf54fbab7058bf2e8376d6793cebb1c313def7",
+    "../grpo/exclude.json": "1cacb86ea52bc51d296815095624a28ee95bdc8cc18df3932f22aef2e3035e31",
+    "../grpo/flow.py": "1ad718382685fdce7f5ee9d341b08929106cd4fb9eab50885f172b3c68744922",
+    "../grpo/model.py": "6a11928c4ccde2656f1aedda110aace0a1611c415a93b29d8d1bec4d068d1c06",
+    "../grpo/paths.py": "a82ab6e1a8d2db8bc89dfa6333579224398e781ebb184db1655781155d3484ec",
+    "../grpo/plan.py": "50b7af1e46ef65d0a1ff8561e263076771406639a24e6d17a89a18bc01b4de01",
+    "../grpo/precheck.py": "80d62bc11ba085b63523ac6197daa5da631f860b1435f9981d07430f726920db",
+    "../grpo/robotwin": "0af9759fa2a436569ac95e33fe310fb64c5c948f5c106151f74394c825251c1f",
+    "../grpo/routing.py": "866e611be6094869b380df3496e3e469fb8cf8db4daa295534cef98d36315be6",
+    "../grpo/sft.py": "c1ab6020b2923b7df6f0e85d6efccf762b64f8baf4c1c368e1d938c2151f5bb5",
+    "../grpo/simulator.py": "02d967c4427aab651123126a180dd57880b5be7713e00fea5b6546b02fe075da",
+    "../grpo/train.py": "53cc22f5bb0266cb7589ad1b833099330c7a6b1ce14889b5cfa555a654bec0fb",
+    "../grpo/validate.py": "40420b838760c28396ff345b712010ae00644ff40095e22ddada3df0e4c0c097"
+  },
+  "packaged_eval": "185d40cab833f9aebbdaa0b16b8bc49e346b832fb88bf1d8ea2bb811b56a097d",
+  "policy": "85e38ea07e5c551b50930f14e2787b96c92f3647fad64d95f263b3ee4febb8ad"
+}
