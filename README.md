@@ -10,7 +10,9 @@
 
 ## 1. 只检查数据
 
-需要 GitHub 和 HF 私有仓库的读取权限。先用 `hf auth login` 登录具有数据集读取权限的账号。以下命令使用 Bash，在同一终端中执行。只核对清单时可跳过 `cfg7200.pt`，去掉 `--checkpoint`，在 `hf download` 命令末尾加 `--include rl-inputs.zip` 并跳过外层 `sha256sum`。解包后仍会核对所有内部文件的摘要。
+本代码仓库和配套的 RL 数据集均可免登录下载。第 3 节的独立数据集和第三方模型可能需要单独申请权限。以下命令使用 Bash，在同一终端中执行。
+
+只核对清单时可跳过 `cfg7200.pt`。在 `hf download` 命令末尾加 `--include rl-inputs.zip`，跳过外层 `sha256sum`，并从最后一条命令中去掉 `--checkpoint "$NAV2_RL_INIT"`。解包后仍会核对所有内部文件的摘要。
 
 ```bash
 export EXP="$HOME/tree4-rl"
